@@ -16,7 +16,7 @@ Fontes: Fraunces (títulos) + DM Sans (texto). Granulado via filtro SVG `feTurbu
 
 ## Pendências (confirmar com a Jully)
 - [x] Número do WhatsApp (+55 19 98240-4635)
-- [ ] Atendimento online, presencial ou ambos (+ cidade/endereço)
+- [x] Atendimento: só online, por videochamada
 - [ ] Duração e frequência das sessões
 - [x] E-mail (jullysouza.psi@gmail.com)
 - [ ] Link do Instagram
