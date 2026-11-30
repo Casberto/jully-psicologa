@@ -18,5 +18,6 @@ Fontes: Fraunces (títulos) + DM Sans (texto). Granulado via filtro SVG `feTurbu
 - [x] Número do WhatsApp (+55 19 98240-4635)
 - [ ] Atendimento online, presencial ou ambos (+ cidade/endereço)
 - [ ] Duração e frequência das sessões
-- [ ] Links de Instagram e e-mail
+- [x] E-mail (jullysouza.psi@gmail.com)
+- [ ] Link do Instagram
 - [ ] Fotos extras (consultório, mar/viagens) para a seção "Quem sou eu"
