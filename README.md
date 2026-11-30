@@ -1,6 +1,6 @@
-# Jully Izabelly · Psicóloga
+# Jully Souza · Psicóloga
 
-Landing page da psicóloga Jully Izabelly de Souza (CRP 06/219630). Objetivo: gerar agendamentos via WhatsApp.
+Landing page da psicóloga Jully Souza (CRP 06/219630). Objetivo: gerar agendamentos via WhatsApp.
 
 Site estático: abra `index.html` no navegador. Não precisa de build.
 
