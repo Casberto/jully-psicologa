@@ -250,3 +250,8 @@ section { padding: clamp(4rem, 9vw, 8rem) clamp(1.2rem, 5vw, 3rem); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- Ajustes de conversão ---------- */
+.nota-acao { font-size: .95rem; margin: -.8rem 0 1rem; opacity: .85; }
+.em-resumo { background: var(--branco); border-radius: 16px; padding: .9rem 1.1rem; margin-bottom: 1rem; }
+.em-resumo strong { color: var(--bordo); }
